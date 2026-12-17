@@ -2,8 +2,8 @@
 name: pugongying-lead-gen
 display_name: 蒲公英客资收集榜观察
 display_name_en: PGY Lead Gen Board Watch
-description: "小红薯蒲公英内容广场只读技能：按 8 大榜单拉取热门商业笔记快照，支持行业、场域、内容类型、题材、报价与粉丝区间筛选，服务客资收集榜观察相关选题与投放灵感。触发词：客资收集、留资、线索获客、获客题材、蒲公英、内容广场、pugongying、pgy。不是小红薯全站关键词搜索，不登录不发布不编造数据。需在 www.guaikei.com 开通 GUAIKEI_API_TOKEN（第三方付费服务，按量 / 包月，包月单次最多 10 条）。抖音、快手不要用本技能。"
-description_zh: "只读拉取蒲公英内容广场 8 榜商业笔记快照，盯蒲公英客资收集榜，按行业看留资获客题材与达人素材；需 GUAIKEI_API_TOKEN，可用 --dry-run 免 Key 先验参。"
+description: "小红书蒲公英内容广场只读技能：按 8 大榜单拉取热门商业笔记快照，支持行业、场域、内容类型、题材、报价与粉丝区间筛选，服务客资收集榜观察相关选题与投放灵感。触发词：客资收集、留资、线索获客、获客题材、蒲公英、内容广场、pugongying、pgy。不是小红书全站关键词搜索，不登录不发布不编造数据。需在 www.guaikei.com 开通 GUAIKEI_API_TOKEN（第三方付费服务，按量 / 包月，包月单次最多 10 条）。抖音、快手不要用本技能。"
+description_zh: "只读拉取小红书蒲公英内容广场 8 榜商业笔记快照，盯蒲公英客资收集榜，按行业看留资获客题材与达人素材；需 GUAIKEI_API_TOKEN，可用 --dry-run 免 Key 先验参。"
 description_en: "Read-only Pugongying Content Square (8 boards) for PGY Lead Gen Board Watch: commercial-note snapshots for topic and placement research. Needs GUAIKEI_API_TOKEN; --dry-run works without a key."
 examples_zh:
   - "产品种草里美妆个护最近什么笔记在跑？"
